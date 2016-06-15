@@ -23,7 +23,7 @@ When this is added to an element, the element will be hidden if any of its child
 <h1 hide-if-empty>Title: <csl-title></csl-title></h1>
 ```
 
-This would cause the entire `<h1\>` element to be not displayed if the title of the item is not populated.
+This would cause the entire `<h1>` element to be not displayed if the title of the item is not populated.
 
 ```html
 <div hide-if-empty>
@@ -32,7 +32,7 @@ This would cause the entire `<h1\>` element to be not displayed if the title of 
 </div>
 ```
 
-This would cause the entire `<h1\>` element to be not display if either the title or author of the item are not populated
+This would cause the entire `<h1>` element to be not display if either the title or author of the item are not populated
 
 ### rebus-linkify
 

@@ -32,7 +32,7 @@ This would cause the entire `<h1>` element to be not displayed if the title of t
 </div>
 ```
 
-This would cause the entire `<h1>` element to be not display if either the title or author of the item are not populated
+This would cause the entire `<div>` element and its children to be not display if either the title or author of the item are not populated
 
 ### rebus-linkify
 
